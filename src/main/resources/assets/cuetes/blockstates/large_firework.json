@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "lit=false": {
+      "model": "cuetes:block/large_firework"
+    },
+    "lit=true": {
+      "model": "cuetes:block/large_firework"
+    }
+  }
+}

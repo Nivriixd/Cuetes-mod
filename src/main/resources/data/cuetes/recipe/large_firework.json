@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "F": {
+      "item": "cuetes:fuse"
+    },
+    "T": {
+      "item": "cuetes:firework_tube"
+    },
+    "G": {
+      "item": "minecraft:gunpowder"
+    }
+  },
+  "pattern": [
+    " F ",
+    "TGT",
+    "TGT"
+  ],
+  "result": {
+    "id": "cuetes:large_firework",
+    "count": 1
+  }
+}
